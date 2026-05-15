@@ -1,0 +1,51 @@
+product_id,product_name,category,price
+1,Product_1,Home & Garden,456.81
+2,Product_2,Home & Garden,78.17
+3,Product_3,Home & Garden,59.39
+4,Product_4,Clothing,135.45
+5,Product_5,Sports,365.79
+6,Product_6,Toys,300.55
+7,Product_7,Electronics,60.08
+8,Product_8,Sports,460.19
+9,Product_9,Home & Garden,397.14
+10,Product_10,Sports,21.28
+11,Product_11,Toys,329.17
+12,Product_12,Electronics,387.91
+13,Product_13,Electronics,193.47
+14,Product_14,Toys,43.77
+15,Product_15,Toys,47.89
+16,Product_16,Home & Garden,61.08
+17,Product_17,Electronics,421.82
+18,Product_18,Sports,456.24
+19,Product_19,Clothing,70.18
+20,Product_20,Clothing,125.59
+21,Product_21,Toys,91.11
+22,Product_22,Home & Garden,101.3
+23,Product_23,Clothing,420.37
+24,Product_24,Electronics,172.75
+25,Product_25,Toys,162.61
+26,Product_26,Sports,121.42
+27,Product_27,Toys,307.87
+28,Product_28,Sports,195.86
+29,Product_29,Toys,374.68
+30,Product_30,Toys,110.73
+31,Product_31,Toys,396.02
+32,Product_32,Sports,305.82
+33,Product_33,Sports,65.99
+34,Product_34,Toys,213.11
+35,Product_35,Clothing,433.12
+36,Product_36,Home & Garden,462.25
+37,Product_37,Home & Garden,238.19
+38,Product_38,Home & Garden,245.61
+39,Product_39,Sports,460.04
+40,Product_40,Sports,297.66
+41,Product_41,Clothing,26.09
+42,Product_42,Home & Garden,457.25
+43,Product_43,Home & Garden,131.63
+44,Product_44,Toys,293.04
+45,Product_45,Sports,91.1
+46,Product_46,Home & Garden,26.6
+47,Product_47,Clothing,162.62
+48,Product_48,Clothing,392.44
+49,Product_49,Home & Garden,146.02
+50,Product_50,Sports,117.85
